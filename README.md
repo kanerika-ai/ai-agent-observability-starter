@@ -259,3 +259,8 @@ The database is populated with ~45 products across 7 categories, 50 randomised c
 ## License
 
 MIT
+
+
+---
+
+Learn more about Kanerika's enterprise AI services → [kanerika.com](https://kanerika.com/)
